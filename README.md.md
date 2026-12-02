@@ -72,7 +72,7 @@ Una **VPN (Virtual Private Network / Red Privada Virtual)** establece un túnel 
 ![Request URL modificada; Accept ecoding modificada](Captura-Url-Accept-encoding.png)
 
 #### 2. Modificación de Host
-![Host modificado](Captura-Modific-Host.png)
+![Host modificado](Captura-Modific-Host.png) 
 
 ### VPN vs. Modo Incógnito / Navegación Privada
 Es fundamental no confundir estas dos herramientas:
